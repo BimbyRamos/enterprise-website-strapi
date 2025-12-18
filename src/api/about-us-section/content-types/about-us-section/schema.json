@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_us_sections",
+  "info": {
+    "singularName": "about-us-section",
+    "pluralName": "about-us-sections",
+    "displayName": "About Us Section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "companyName": {
+      "type": "string",
+      "required": true
+    },
+    "mainDescription": {
+      "type": "text",
+      "required": true
+    },
+    "secondaryDescription": {
+      "type": "text"
+    },
+    "stats": {
+      "type": "json"
+    },
+    "values": {
+      "type": "json"
+    },
+    "achievements": {
+      "type": "json"
+    }
+  }
+}
